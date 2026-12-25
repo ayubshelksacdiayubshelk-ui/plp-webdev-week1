@@ -6,7 +6,7 @@ It introduces me, showcases my skills, and provides my contact information.
 
 ## Live Website
 
-https://YOUR-USERNAME.github.io/plp-webdev-week1/
+https://github.com/ayubshelksacdiayubshelk-ui
 
 ## What I Learned
 
